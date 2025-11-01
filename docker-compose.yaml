@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  bot:
+    build: .
+    volumes:
+      - bot_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  bot_data:
